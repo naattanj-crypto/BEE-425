@@ -1723,7 +1723,7 @@
 	)
 	(text "ROTARY ENCODER"
 		(exclude_from_sim no)
-		(at 117.348 34.544 0)
+		(at 119.634 18.542 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -1736,7 +1736,7 @@
 	)
 	(text "DIGITAL POT"
 		(exclude_from_sim no)
-		(at 89.662 38.862 0)
+		(at 55.118 23.368 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -1901,7 +1901,7 @@
 	)
 	(symbol
 		(lib_id "Potentiometer_Digital:MCP41010")
-		(at 87.884 53.594 0)
+		(at 53.34 38.1 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1913,7 +1913,7 @@
 		(fields_autoplaced yes)
 		(uuid "43e41c56-0dd6-4a42-8f1d-d6aafb514e9e")
 		(property "Reference" "U3"
-			(at 85.7407 40.894 0)
+			(at 51.1967 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1924,7 +1924,7 @@
 			)
 		)
 		(property "Value" "MCP41010"
-			(at 85.7407 43.434 0)
+			(at 51.1967 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1935,7 +1935,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.884 53.594 0)
+			(at 53.34 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1946,7 +1946,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/11195c.pdf"
-			(at 87.884 53.594 0)
+			(at 53.34 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1957,7 +1957,7 @@
 			)
 		)
 		(property "Description" "Single Digital Potentiometer, SPI interface, 256 taps, 10 kohm"
-			(at 87.884 53.594 0)
+			(at 53.34 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2210,7 +2210,7 @@
 	)
 	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 117.094 49.022 0)
+		(at 119.38 33.02 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2222,7 +2222,7 @@
 		(fields_autoplaced yes)
 		(uuid "8b3de8c4-f1fe-4008-a66a-33e98d2d647e")
 		(property "Reference" "SW1"
-			(at 117.094 38.862 0)
+			(at 119.38 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2232,7 +2232,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 117.094 41.402 0)
+			(at 119.38 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2242,7 +2242,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.904 44.958 0)
+			(at 123.19 28.956 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2253,7 +2253,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 117.094 42.418 0)
+			(at 119.38 26.416 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2264,7 +2264,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 117.094 49.022 0)
+			(at 119.38 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
