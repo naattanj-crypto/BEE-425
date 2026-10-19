@@ -433,6 +433,7 @@
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
       "four_way_junction": "ignore",
+      "global_label_dangling": "warning",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
       "isolated_pin_label": "warning",
@@ -453,6 +454,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -500,16 +502,20 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
     "last_paths": {
+      "gencad": "",
       "idf": "",
       "netlist": "",
       "plot": "",
+      "pos_files": "",
       "specctra_dsn": "",
+      "step": "",
+      "svg": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -620,9 +626,17 @@
     "meta": {
       "version": 1
     },
+    "net_format_name": "",
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
+    "space_save_all_events": true,
+    "spice_current_sheet_as_root": false,
+    "spice_external_command": "spice \"%I\"",
+    "spice_model_current_sheet_as_root": true,
+    "spice_save_all_currents": false,
+    "spice_save_all_dissipations": false,
+    "spice_save_all_voltages": false,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
     "top_level_sheets": [
@@ -632,13 +646,25 @@
         "uuid": "11947c4f-7769-4974-a3bc-1e40827c8535"
       }
     ],
-    "used_designators": "U1-8,C1,J1-8,H1,SW1,TP1",
+    "used_designators": "C1,H1,J1-8,SW1,TP1,U1-8",
     "variants": []
   },
   "sheets": [
     [
       "11947c4f-7769-4974-a3bc-1e40827c8535",
       "Root"
+    ],
+    [
+      "a8be2cdf-909e-430d-a197-96ceece27067",
+      "ESP32 + Sensors"
+    ],
+    [
+      "ceffca06-33b2-4287-a9fd-21dd953952ac",
+      "OPAMPS"
+    ],
+    [
+      "bac2f733-3674-4169-8342-edf9c039fc9e",
+      "POWER"
     ]
   ],
   "text_variables": {},
