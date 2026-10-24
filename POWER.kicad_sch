@@ -1031,6 +1031,16 @@
 		)
 		(uuid "b3f121f7-a45e-446b-b1d1-a9fae1782974")
 	)
+	(text "TO DO: Use LM1117T-3.3/NOPB instead. 9V - 3.3V LDO. Details on Doc"
+		(exclude_from_sim no)
+		(at 102.616 42.164 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d1be7c3e-eaf7-4f5e-ab72-41d7201dba99")
+	)
 	(junction
 		(at 111.76 62.23)
 		(diameter 0)
