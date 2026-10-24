@@ -1869,7 +1869,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 118.11) (xy 153.67 123.19)
+			(xy 153.67 118.11) (xy 153.67 121.92)
 		)
 		(stroke
 			(width 0)
@@ -4464,7 +4464,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 53.34 137.414 0)
+		(at 52.07 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4475,7 +4475,7 @@
 		(fields_autoplaced yes)
 		(uuid "f5b3fc88-0045-4cfe-b9d1-8b9606c6c27b")
 		(property "Reference" "H1"
-			(at 55.88 136.1439 0)
+			(at 54.61 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4486,7 +4486,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 55.88 138.6839 0)
+			(at 54.61 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4497,7 +4497,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 137.414 0)
+			(at 52.07 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4508,7 +4508,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 137.414 0)
+			(at 52.07 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4519,7 +4519,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 53.34 137.414 0)
+			(at 52.07 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4540,7 +4540,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 153.67 123.19 0)
+		(at 153.67 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4551,7 +4551,7 @@
 		(fields_autoplaced yes)
 		(uuid "fada3a59-d821-47d1-a50d-727db6178157")
 		(property "Reference" "#PWR012"
-			(at 153.67 129.54 0)
+			(at 153.67 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4562,7 +4562,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 153.67 128.27 0)
+			(at 153.67 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4572,7 +4572,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 123.19 0)
+			(at 153.67 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4583,7 +4583,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 123.19 0)
+			(at 153.67 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4594,7 +4594,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 153.67 123.19 0)
+			(at 153.67 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
