@@ -1430,6 +1430,16 @@
 		)
 		(uuid "e1f245dd-3d7c-4b0b-8a70-1d95edf777c5")
 	)
+	(text "Look into Buffer addition\n"
+		(exclude_from_sim no)
+		(at 120.65 112.014 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ea33310c-1d04-440e-99d3-baf2eecbb924")
+	)
 	(text "GAIN/AMPLIFICATION\n\nOFFSET\n"
 		(exclude_from_sim no)
 		(at 194.31 70.612 0)
@@ -2157,7 +2167,7 @@
 		)
 		(uuid "fc9d23a1-436c-461c-ae0b-765732210def")
 	)
-	(label "+3V"
+	(label "+3.3V"
 		(at 200.66 120.65 0)
 		(effects
 			(font
@@ -3064,7 +3074,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small_US")
-		(at 102.87 40.64 0)
+		(at 102.87 40.64 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3075,25 +3085,25 @@
 		(fields_autoplaced yes)
 		(uuid "4202875e-fdac-42d5-a3d8-3c7899692eb8")
 		(property "Reference" "C7"
-			(at 105.41 39.4969 0)
+			(at 105.41 39.2429 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "10uF"
-			(at 105.41 42.0369 0)
+			(at 105.41 41.7829 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -3166,7 +3176,7 @@
 				)
 			)
 		)
-		(property "Value" "ICL7660"
+		(property "Value" "ICL7660A"
 			(at 58.42 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)

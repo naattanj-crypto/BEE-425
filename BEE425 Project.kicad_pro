@@ -437,7 +437,7 @@
         "uuid": "11947c4f-7769-4974-a3bc-1e40827c8535"
       }
     ],
-    "used_designators": "#PWR21-24",
+    "used_designators": "#PWR21-24,U1",
     "variants": []
   },
   "sheets": [
