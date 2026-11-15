@@ -243,6 +243,192 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_Coaxial"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0.254 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_Coaxial"
+				(at 2.921 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.778 0)
+					(mid 0.222 -1.8079)
+					(end -1.778 -0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.778 0.508)
+					(mid 0.2221 1.8084)
+					(end 1.778 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "In"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "Ext"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Polarized_Small_US"
 			(pin_numbers
 				(hide yes)
@@ -561,6 +747,146 @@
 				(pin passive line
 					(at 0 -2.54 90)
 					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
 					(name ""
 						(effects
 							(font
@@ -1014,6 +1340,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "FINAL OUTPUT (BNC cable)"
+		(exclude_from_sim no)
+		(at 203.708 50.038 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2777c18b-dac5-42be-8854-2d1f2083039c")
+	)
+	(text "GND plane"
+		(exclude_from_sim no)
+		(at 217.932 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5a799ddb-f57b-459b-b7ad-67682a6db990")
+	)
 	(text "VOLTAGE REGULATOR\n"
 		(exclude_from_sim no)
 		(at 98.044 52.578 0)
@@ -1027,25 +1373,15 @@
 		)
 		(uuid "b3f121f7-a45e-446b-b1d1-a9fae1782974")
 	)
-	(text "TO DO: Use LM1117T-3.3/NOPB instead. 9V - 3.3V LDO. Details on Doc"
+	(text "9V - 3.3V LDO Vertical (Use heatsink)"
 		(exclude_from_sim no)
-		(at 102.616 42.164 0)
+		(at 99.06 44.958 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "d1be7c3e-eaf7-4f5e-ab72-41d7201dba99")
-	)
-	(text "Heatsink\n"
-		(exclude_from_sim no)
-		(at 72.898 48.514 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "ddf9c626-5609-45fc-8393-d993a4d3923f")
 	)
 	(junction
 		(at 111.76 62.23)
@@ -1058,6 +1394,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1fe7ceb6-793e-4156-8179-dec73d462f55")
+	)
+	(junction
+		(at 78.74 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4941e706-f349-4638-acdf-d142033ec51b")
 	)
 	(junction
 		(at 128.27 62.23)
@@ -1084,6 +1426,16 @@
 			(type default)
 		)
 		(uuid "0106751b-d771-4e0b-aafb-a7de3faec347")
+	)
+	(wire
+		(pts
+			(xy 188.976 63.754) (xy 191.008 63.754)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08fc7a0a-cded-4744-81d2-d241b74fc3e8")
 	)
 	(wire
 		(pts
@@ -1127,7 +1479,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 62.23) (xy 86.36 62.23)
+			(xy 76.2 62.23) (xy 78.74 62.23)
 		)
 		(stroke
 			(width 0)
@@ -1154,6 +1506,16 @@
 			(type default)
 		)
 		(uuid "9363e3c4-e201-465c-aa5a-647b425a76ea")
+	)
+	(wire
+		(pts
+			(xy 78.74 62.23) (xy 86.36 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97d43d6b-5101-4663-9a9c-e0eb2974811b")
 	)
 	(wire
 		(pts
@@ -1227,6 +1589,36 @@
 	)
 	(wire
 		(pts
+			(xy 198.628 63.754) (xy 202.438 63.754)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e95d3fd7-848a-4861-81af-4960b3eedc3e")
+	)
+	(wire
+		(pts
+			(xy 78.74 61.214) (xy 78.74 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb488ded-98da-4e18-8a9f-5379d1b1cb8e")
+	)
+	(wire
+		(pts
+			(xy 207.518 68.834) (xy 207.518 75.184)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb99f71e-1bcb-40ae-bc38-0b466771cc3c")
+	)
+	(wire
+		(pts
 			(xy 111.76 76.2) (xy 111.76 82.55)
 		)
 		(stroke
@@ -1235,9 +1627,33 @@
 		)
 		(uuid "f8101be2-dba9-4b17-9235-f673fa245743")
 	)
+	(global_label "Vout"
+		(shape input)
+		(at 188.976 63.754 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4a899feb-5f39-4825-a446-473c4769d5ac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 182.5327 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "+9V"
 		(shape input)
-		(at 78.74 62.23 90)
+		(at 78.74 61.214 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1247,7 +1663,7 @@
 		)
 		(uuid "5503f80a-2e68-4e3e-bb26-f8cfbb6daa30")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 55.3743 90)
+			(at 78.74 54.3583 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1259,7 +1675,7 @@
 			)
 		)
 	)
-	(global_label "+5V"
+	(global_label "+3.3V"
 		(shape input)
 		(at 135.89 62.23 0)
 		(fields_autoplaced yes)
@@ -1269,9 +1685,9 @@
 			)
 			(justify left)
 		)
-		(uuid "5f687f14-7c5a-4f82-9d42-adefa0aadcee")
+		(uuid "bb27db02-ae50-4f9f-9440-5d95ddf62cbe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 142.7457 62.23 0)
+			(at 143.9058 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1356,6 +1772,86 @@
 			(project "BEE425 Project"
 				(path "/11947c4f-7769-4974-a3bc-1e40827c8535/bac2f733-3674-4169-8342-edf9c039fc9e"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 194.818 63.754 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d158470-a580-40e8-a281-bd5c140cce52")
+		(property "Reference" "R14"
+			(at 194.818 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "50"
+			(at 194.818 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.818 65.532 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.818 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 194.818 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4785a539-8358-4682-b1fb-b7fd59c0d5c8")
+		)
+		(pin "2"
+			(uuid "c147953b-09e6-409a-89c9-9adf3ee8839e")
+		)
+		(instances
+			(project "BEE425 Project"
+				(path "/11947c4f-7769-4974-a3bc-1e40827c8535/bac2f733-3674-4169-8342-edf9c039fc9e"
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -1471,7 +1967,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
 			(at 97.79 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2170,6 +2666,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 207.518 63.754 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "be67bb47-2108-47c1-b83d-46ef85456bad")
+		(property "Reference" "J4"
+			(at 210.312 62.7771 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_Coaxial"
+			(at 210.312 65.3171 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:BNC_Amphenol_B6252HB-NPP3G-50_Horizontal"
+			(at 207.518 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.518 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 207.518 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a0d3a5e-3bc6-413e-af20-7605cc126e60")
+		)
+		(pin "2"
+			(uuid "7409eb7b-22f2-4083-ad0b-2e4b74d3a525")
+		)
+		(instances
+			(project "BEE425 Project"
+				(path "/11947c4f-7769-4974-a3bc-1e40827c8535/bac2f733-3674-4169-8342-edf9c039fc9e"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 97.79 82.55 0)
 		(unit 1)
@@ -2242,6 +2820,84 @@
 			(project "BEE425 Project"
 				(path "/11947c4f-7769-4974-a3bc-1e40827c8535/bac2f733-3674-4169-8342-edf9c039fc9e"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 207.518 75.184 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ebb87360-9d5d-443c-a538-b151424fda1f")
+		(property "Reference" "#PWR022"
+			(at 207.518 81.534 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 207.518 80.264 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 207.518 75.184 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.518 75.184 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 207.518 75.184 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f953ddfc-90d8-41ca-a065-1e7db5895ce5")
+		)
+		(instances
+			(project "BEE425 Project"
+				(path "/11947c4f-7769-4974-a3bc-1e40827c8535/bac2f733-3674-4169-8342-edf9c039fc9e"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
