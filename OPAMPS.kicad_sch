@@ -6105,7 +6105,8 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 202.184 164.592 90)
+		(at 202.184 164.592 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6113,7 +6114,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b38a64e8-0297-4fb3-87dd-ecc4c9f749f0")
 		(property "Reference" "R7"
 			(at 202.184 158.242 90)
