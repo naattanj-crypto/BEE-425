@@ -1979,6 +1979,18 @@
 		(uuid "7bff6563-3a46-47f3-832d-16ab498183b4")
 	)
 	(junction
+		(at 27.686 59.182)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81b5a286-5ee0-4c32-aab6-4913650870f4")
+	)
+	(junction
+		(at 27.686 62.484)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "841345ef-650d-4e7b-9331-2d6a6292848f")
+	)
+	(junction
 		(at 333.756 40.386)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1997,12 +2009,6 @@
 		(uuid "90df3900-bd8b-40ce-b678-f2454a7e91d6")
 	)
 	(junction
-		(at 39.37 55.626)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "95ae3293-81ff-4088-9281-f6aee784c655")
-	)
-	(junction
 		(at 192.024 144.272)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2019,12 +2025,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a585a268-2b03-4e9d-ac92-7641720cd31d")
-	)
-	(junction
-		(at 39.37 58.928)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cdd20bc4-4743-44dd-9dac-13e3cf2ab66d")
 	)
 	(junction
 		(at 92.964 59.182)
@@ -2142,26 +2142,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 62.738) (xy 34.29 65.532)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ff25e3d-799f-436d-ae6b-bc29f56affe5")
-	)
-	(wire
-		(pts
-			(xy 34.29 53.086) (xy 34.29 55.118)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "107cd390-38f1-4892-bf52-08a0704356f4")
-	)
-	(wire
-		(pts
 			(xy 169.164 132.842) (xy 211.074 132.842)
 		)
 		(stroke
@@ -2169,16 +2149,6 @@
 			(type default)
 		)
 		(uuid "110ecc7a-4413-486a-a5c7-177c105ad5d5")
-	)
-	(wire
-		(pts
-			(xy 38.1 58.928) (xy 39.37 58.928)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17f03cde-c99e-4cfe-ba8e-2295b0658b90")
 	)
 	(wire
 		(pts
@@ -2312,6 +2282,26 @@
 	)
 	(wire
 		(pts
+			(xy 27.686 59.182) (xy 30.48 59.182)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38be3fdf-98ba-421e-b89d-c5f014e09706")
+	)
+	(wire
+		(pts
+			(xy 34.29 62.992) (xy 34.29 65.532)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39667c32-71d5-4c31-9a6e-c7daa0562d95")
+	)
+	(wire
+		(pts
 			(xy 320.548 55.626) (xy 310.388 55.626)
 		)
 		(stroke
@@ -2319,6 +2309,16 @@
 			(type default)
 		)
 		(uuid "3ac7c730-abc6-424b-a4ab-2c76ea4be3e6")
+	)
+	(wire
+		(pts
+			(xy 27.686 59.182) (xy 27.686 62.484)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c1f829b-54cc-4f5e-8b7c-50b6bcf9eacc")
 	)
 	(wire
 		(pts
@@ -2622,23 +2622,13 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 58.928) (xy 39.37 55.626)
+			(xy 175.514 106.172) (xy 175.514 130.302)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "80bc0415-4a37-4890-8283-cd81be9aac63")
-	)
-	(wire
-		(pts
-			(xy 39.37 58.928) (xy 39.878 58.928)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "827a0bb2-592a-4d33-a3ca-f106ef7bef09")
+		(uuid "7ed4de9e-9e5c-450c-a47d-db629cc10b16")
 	)
 	(wire
 		(pts
@@ -2902,16 +2892,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.514 106.172) (xy 175.514 130.302)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7bb680b-b6be-46dc-bbc1-139fdaeecc79")
-	)
-	(wire
-		(pts
 			(xy 92.964 69.342) (xy 92.964 73.152)
 		)
 		(stroke
@@ -3022,13 +3002,23 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 55.626) (xy 40.64 55.626)
+			(xy 27.686 62.484) (xy 25.908 62.484)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "eddfc49f-0e42-4aa1-b0ae-805fa1b35e74")
+	)
+	(wire
+		(pts
+			(xy 34.29 53.086) (xy 34.29 55.372)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef19a997-2dec-4641-a519-520afbea4296")
 	)
 	(wire
 		(pts
@@ -3039,6 +3029,16 @@
 			(type default)
 		)
 		(uuid "f4e2266b-1feb-400c-afa2-c46602757859")
+	)
+	(wire
+		(pts
+			(xy 26.162 59.182) (xy 27.686 59.182)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc1d4e59-1f20-4d93-9af8-f6f1804c549d")
 	)
 	(wire
 		(pts
@@ -3308,17 +3308,17 @@
 	)
 	(global_label "Vfilter"
 		(shape input)
-		(at 39.878 58.928 0)
+		(at 26.162 59.182 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "73f6e02f-51c5-44cc-a1e8-ac17884b4eab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 47.8938 58.928 0)
+			(at 18.1462 59.182 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3326,7 +3326,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3524,17 +3524,17 @@
 	)
 	(global_label "D34"
 		(shape input)
-		(at 40.64 55.626 0)
+		(at 25.908 62.484 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "f27d93a0-233d-4016-a585-34ea646c2137")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 46.66 55.626 0)
+			(at 19.888 62.484 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3542,7 +3542,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -6185,7 +6185,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer")
-		(at 34.29 58.928 0)
+		(at 34.29 59.182 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6193,32 +6193,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bbb9b10d-f005-466b-aeb5-e78c835cb294")
 		(property "Reference" "RV1"
-			(at 32.512 57.6579 0)
+			(at 52.578 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "R_Potentiometer"
-			(at 32.512 60.1979 0)
+			(at 52.578 57.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK163_Single_Horizontal"
-			(at 34.29 58.928 0)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+			(at 34.29 59.182 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6229,7 +6228,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 58.928 0)
+			(at 34.29 59.182 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6240,7 +6239,7 @@
 			)
 		)
 		(property "Description" "Potentiometer"
-			(at 34.29 58.928 0)
+			(at 34.29 59.182 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6251,7 +6250,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 34.29 58.928 0)
+			(at 34.29 59.182 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6262,7 +6261,7 @@
 			)
 		)
 		(property "Sim.Type" "POT"
-			(at 34.29 58.928 0)
+			(at 34.29 59.182 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6273,7 +6272,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
-			(at 34.29 58.928 0)
+			(at 34.29 59.182 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7107,7 +7106,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 39.37 55.626 0)
+		(at 27.686 62.484 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7118,7 +7117,7 @@
 		(fields_autoplaced yes)
 		(uuid "fdc419c2-4fae-4cfc-bd56-c6bd7637dd74")
 		(property "Reference" "TP1"
-			(at 40.894 52.3239 0)
+			(at 26.162 65.7861 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7132,7 +7131,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 40.894 52.9589 0)
+			(at 26.162 65.1511 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7144,7 +7143,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 44.45 55.626 0)
+			(at 22.606 62.484 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7155,7 +7154,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 55.626 0)
+			(at 22.606 62.484 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7166,7 +7165,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 39.37 55.626 0)
+			(at 27.686 62.484 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
