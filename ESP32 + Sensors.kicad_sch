@@ -2088,18 +2088,6 @@
 		)
 		(uuid "d6da91eb-3e59-4515-b9fb-63ba38fbb5f8")
 	)
-	(junction
-		(at 216.662 34.036)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "99d38986-16e7-44ad-94d9-af35337f46e1")
-	)
-	(junction
-		(at 220.472 34.036)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a924781e-5bb2-4875-96b7-d4ac927814e2")
-	)
 	(wire
 		(pts
 			(xy 157.226 34.036) (xy 156.21 34.036)
@@ -2272,16 +2260,6 @@
 	)
 	(wire
 		(pts
-			(xy 220.472 34.036) (xy 223.52 34.036)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bff445e-cbfd-486d-b3cb-6a7e013175ae")
-	)
-	(wire
-		(pts
 			(xy 71.12 139.7) (xy 74.422 139.7)
 		)
 		(stroke
@@ -2292,7 +2270,7 @@
 	)
 	(wire
 		(pts
-			(xy 216.662 34.036) (xy 220.472 34.036)
+			(xy 216.662 34.036) (xy 223.52 34.036)
 		)
 		(stroke
 			(width 0)
@@ -2329,16 +2307,6 @@
 			(type default)
 		)
 		(uuid "6cff4fd8-7738-4764-8121-e7a75dff4b57")
-	)
-	(wire
-		(pts
-			(xy 220.472 31.75) (xy 220.472 34.036)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e250a7b-15dc-40ce-bc09-769d4478b534")
 	)
 	(wire
 		(pts
@@ -2559,16 +2527,6 @@
 			(type default)
 		)
 		(uuid "b18b8184-2b64-4986-b836-ffe3fa69b7c6")
-	)
-	(wire
-		(pts
-			(xy 216.662 31.75) (xy 216.662 34.036)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf46a764-5522-4919-8414-81fd629597e4")
 	)
 	(wire
 		(pts
@@ -3844,30 +3802,6 @@
 			)
 		)
 	)
-	(global_label "AGND"
-		(shape input)
-		(at 216.662 31.75 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b0a556f2-f191-49a0-9dad-7481a234558b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 216.662 24.4599 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "+3.3V"
 		(shape input)
 		(at 151.384 68.58 90)
@@ -4033,30 +3967,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "DGND"
-		(shape input)
-		(at 220.472 31.75 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c26d727f-1b74-4d2e-8f9b-2081359209e6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.472 24.2785 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)

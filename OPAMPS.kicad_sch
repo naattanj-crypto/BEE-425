@@ -1949,6 +1949,12 @@
 		(uuid "1a0366ba-a6b2-469c-82b5-d8860d526a5b")
 	)
 	(junction
+		(at 334.01 40.386)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40faa68a-4ebb-4767-8239-5ef95ed6ca41")
+	)
+	(junction
 		(at 114.554 103.124)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1989,12 +1995,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "841345ef-650d-4e7b-9331-2d6a6292848f")
-	)
-	(junction
-		(at 333.756 40.386)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "84d088fa-b137-4be4-8ca0-da52150f23f3")
 	)
 	(junction
 		(at 178.816 41.91)
@@ -2159,6 +2159,16 @@
 			(type default)
 		)
 		(uuid "19136922-5da3-45f1-99d8-f0781f22304e")
+	)
+	(wire
+		(pts
+			(xy 334.01 40.386) (xy 343.916 40.386)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20a8e29a-4fa3-46ec-bde9-74cbb55a880a")
 	)
 	(wire
 		(pts
@@ -2562,7 +2572,7 @@
 	)
 	(wire
 		(pts
-			(xy 333.756 40.386) (xy 343.916 40.386)
+			(xy 310.388 40.386) (xy 334.01 40.386)
 		)
 		(stroke
 			(width 0)
@@ -2682,13 +2692,13 @@
 	)
 	(wire
 		(pts
-			(xy 333.756 40.386) (xy 333.756 49.276)
+			(xy 334.01 54.356) (xy 334.01 57.912)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "912c9dc1-9057-4f01-97ed-5e13399650a9")
+		(uuid "91d584a6-dbd8-4c0d-87f4-5fd9b44b0c79")
 	)
 	(wire
 		(pts
@@ -2862,16 +2872,6 @@
 	)
 	(wire
 		(pts
-			(xy 333.756 54.356) (xy 333.756 57.912)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b31fe1ba-3aeb-46e6-88b4-747dcd383e80")
-	)
-	(wire
-		(pts
 			(xy 158.75 164.592) (xy 161.544 164.592)
 		)
 		(stroke
@@ -2972,13 +2972,13 @@
 	)
 	(wire
 		(pts
-			(xy 310.388 40.386) (xy 333.756 40.386)
+			(xy 334.01 49.276) (xy 334.01 40.386)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "de56fb0f-8184-4d51-9946-c49800c467bd")
+		(uuid "df5d8c13-9437-46d5-835a-4ae3a4297272")
 	)
 	(wire
 		(pts
@@ -4460,7 +4460,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 333.756 57.912 0)
+		(at 334.01 57.912 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4471,7 +4471,7 @@
 		(fields_autoplaced yes)
 		(uuid "3f89121c-c6cb-4659-8c01-be784ff0a91b")
 		(property "Reference" "#PWR010"
-			(at 333.756 64.262 0)
+			(at 334.01 64.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4482,7 +4482,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 333.756 62.992 0)
+			(at 334.01 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4492,7 +4492,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 333.756 57.912 0)
+			(at 334.01 57.912 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4503,7 +4503,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 333.756 57.912 0)
+			(at 334.01 57.912 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4514,7 +4514,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 333.756 57.912 0)
+			(at 334.01 57.912 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4538,7 +4538,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small_US")
-		(at 333.756 51.816 180)
+		(at 334.01 51.816 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4549,29 +4549,29 @@
 		(fields_autoplaced yes)
 		(uuid "4202875e-fdac-42d5-a3d8-3c7899692eb8")
 		(property "Reference" "C7"
-			(at 336.296 50.4189 0)
+			(at 336.55 50.6729 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "10uF"
-			(at 336.296 52.9589 0)
+			(at 336.55 53.2129 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
-			(at 333.756 51.816 0)
+			(at 334.01 51.816 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4582,7 +4582,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 333.756 51.816 0)
+			(at 334.01 51.816 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4593,7 +4593,7 @@
 			)
 		)
 		(property "Description" "capacitor, small US symbol"
-			(at 333.756 51.816 0)
+			(at 334.01 51.816 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
