@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 1,
+          "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -666,7 +666,7 @@
         "uuid": "11947c4f-7769-4974-a3bc-1e40827c8535"
       }
     ],
-    "used_designators": "#PWR24,H1-4,NT1,SW2,TP1",
+    "used_designators": "#FLG1-3,#PWR24,H1-4,NT1,SW2,TP1",
     "variants": []
   },
   "sheets": [
