@@ -1885,7 +1885,7 @@
 		)
 		(uuid "b73ef05d-45d7-4e4f-93ff-62c1dc18b39d")
 	)
-	(text "AMPLIFICATION (~8x GAIN)\n\n\n"
+	(text "AMPLIFICATION (~17x GAIN)\n\n\n"
 		(exclude_from_sim no)
 		(at 60.96 115.062 0)
 		(effects
@@ -7035,7 +7035,7 @@
 		(fields_autoplaced yes)
 		(uuid "fc3f684c-e57b-4139-8ed3-72f55922a704")
 		(property "Reference" "R3"
-			(at 47.244 132.3339 0)
+			(at 46.99 132.3339 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7045,8 +7045,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 47.244 134.8739 0)
+		(property "Value" "4.034k"
+			(at 46.99 134.8739 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
